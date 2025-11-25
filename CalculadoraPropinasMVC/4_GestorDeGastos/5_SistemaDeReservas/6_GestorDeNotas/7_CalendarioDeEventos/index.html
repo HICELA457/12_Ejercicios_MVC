@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendario de Eventos (MVC)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="root">
+        <h1>Mi Calendario de Eventos</h1>
+
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <button id="prev-month">&lt;</button>
+                <h2 id="month-year-display">Mes y Año</h2>
+                <button id="next-month">&gt;</button>
+            </div>
+
+            <div class="calendar-grid">
+                <div class="day-name">Dom</div>
+                <div class="day-name">Lun</div>
+                <div class="day-name">Mar</div>
+                <div class="day-name">Mié</div>
+                <div class="day-name">Jue</div>
+                <div class="day-name">Vie</div>
+                <div class="day-name">Sáb</div>
+                
+                <div id="days-container" class="days">
+                    </div>
+            </div>
+        </div>
+        
+        <div id="event-details-area" class="details-area">
+            <h3>Eventos en la fecha seleccionada</h3>
+            <p id="selected-date-display">Selecciona un día.</p>
+            <div id="event-list">
+                </div>
+            
+            <button id="show-form-button">Añadir Evento</button>
+            
+            <form id="event-form" class="hidden">
+                <input type="text" id="event-title" placeholder="Título del evento" required>
+                <textarea id="event-description" placeholder="Descripción (opcional)"></textarea>
+                <button type="submit">Guardar</button>
+                <button type="button" id="cancel-form">Cancelar</button>
+            </form>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Gastos (MVC)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="root">
+        <h1>Gestor de Gastos Mensuales</h1>
+
+        <div class="summary-box">
+            <p>Total Gastado en el Mes:</p>
+            <h2 id="total-spent">$0.00</h2>
+            <div id="category-summary">
+                <p>No hay gastos registrados.</p>
+            </div>
+        </div>
+        
+        <form id="expense-form">
+            <h2>Registrar Nuevo Gasto</h2>
+            <input type="text" id="description" placeholder="Descripción del gasto" required>
+            <input type="number" id="amount" placeholder="Monto ($)" min="0.01" step="0.01" required>
+            <select id="category" required>
+                <option value="" disabled selected>Selecciona una categoría</option>
+                <option value="Comida">Comida</option>
+                <option value="Transporte">Transporte</option>
+                <option value="Servicios">Servicios (Luz, Agua, etc.)</option>
+                <option value="Entretenimiento">Entretenimiento</option>
+                <option value="Otros">Otros</option>
+            </select>
+            <button type="submit">Agregar Gasto</button>
+        </form>
+
+        <div class="expense-list-container">
+            <h2>Mis Transacciones</h2>
+            <ul id="expense-list">
+                <p>No hay transacciones.</p>
+            </ul>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

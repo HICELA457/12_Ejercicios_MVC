@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Notas (MVC)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="root">
+        <h1>Gestor de Notas</h1>
+
+        <form id="note-form">
+            <input type="text" id="note-title" placeholder="Título de la Nota" required>
+            <select id="note-category" required>
+                <option value="" disabled selected>Selecciona Categoría</option>
+                <option value="Personal">Personal</option>
+                <option value="Trabajo">Trabajo</option>
+                <option value="Estudios">Estudios</option>
+                <option value="Ideas">Ideas</option>
+                <option value="Otros">Otros</option>
+            </select>
+            <textarea id="note-content" placeholder="Escribe tu nota aquí..." required></textarea>
+            <button type="submit">Guardar Nota</button>
+        </form>
+        
+        <div class="controls-container">
+            <input type="text" id="search-input" placeholder="Buscar por título o contenido...">
+            <select id="filter-category">
+                <option value="">Todas las Categorías</option>
+                <option value="Personal">Personal</option>
+                <option value="Trabajo">Trabajo</option>
+                <option value="Estudios">Estudios</option>
+                <option value="Ideas">Ideas</option>
+                <option value="Otros">Otros</option>
+            </select>
+        </div>
+
+        <div class="notes-container">
+            <h2>Tus Notas</h2>
+            <div id="note-list">
+                <p>No hay notas guardadas.</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

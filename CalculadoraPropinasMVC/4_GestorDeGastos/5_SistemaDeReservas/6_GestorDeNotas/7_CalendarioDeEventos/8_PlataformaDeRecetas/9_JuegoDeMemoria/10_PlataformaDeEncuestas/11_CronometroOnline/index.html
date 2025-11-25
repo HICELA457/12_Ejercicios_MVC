@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronómetro Online (MVC)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="root">
+        <h1>Cronómetro MVC</h1>
+
+        <div class="display-container">
+            <span id="display-min" class="time-segment">00</span>:
+            <span id="display-sec" class="time-segment">00</span>.
+            <span id="display-ms" class="time-segment ms-segment">00</span>
+        </div>
+
+        <div class="controls-container">
+            <button id="main-button" class="btn-main">Start</button>
+            <button id="secondary-button" class="btn-secondary" disabled>Lap</button>
+        </div>
+
+        <div class="laps-container">
+            <h2>Tiempos de Vuelta</h2>
+            <ul id="lap-list">
+                </ul>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Reservas (MVC)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="root">
+        <h1>Sistema de Reservas</h1>
+        
+        <div id="message-area"></div>
+
+        <div class="slots-container">
+            <h2>Slots Disponibles (Hoy)</h2>
+            <ul id="slot-list">
+                <p>Cargando disponibilidad...</p>
+            </ul>
+        </div>
+
+        <div id="booking-form-container" class="hidden">
+            <h2>Reservar Slot <span id="selected-slot-display"></span></h2>
+            <form id="booking-form">
+                <input type="hidden" id="slot-id-input">
+                <input type="text" id="user-name" placeholder="Tu Nombre Completo" required>
+                <input type="email" id="user-email" placeholder="Tu Email" required>
+                <button type="submit" id="confirm-button">Confirmar Reserva</button>
+            </form>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plataforma de Encuestas (MVC)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="root">
+        <h1>Encuesta de Satisfacción</h1>
+        
+        <div id="poll-container">
+            
+            <form id="poll-form">
+                <h2>Cuestionario Rápido</h2>
+                <p>Cargando preguntas...</p>
+
+                <button type="submit" id="submit-button">Votar</button>
+            </form>
+
+            <div id="poll-results" class="hidden">
+                <h2>Resultados de la Encuesta</h2>
+                <button id="reset-button">Reiniciar Encuesta</button>
+            </div>
+            
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

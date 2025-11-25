@@ -1,0 +1,139 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #e9ecef;
+}
+
+#root {
+    max-width: 800px;
+    margin: 20px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #343a40;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #495057;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+/* Summary Box */
+.summary-box {
+    text-align: center;
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    border: 1px solid #dee2e6;
+}
+
+#total-spent {
+    color: #dc3545; /* Rojo para gastos */
+    font-size: 2.5em;
+    margin: 5px 0 15px 0;
+}
+
+#category-summary {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+#category-summary > div {
+    background: #fff;
+    padding: 10px 15px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* Formulario */
+#expense-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: flex-end;
+    background: #e9f5ff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+#expense-form h2 {
+    width: 100%;
+    margin: 0 0 15px 0;
+    border-bottom: none;
+    color: #007bff;
+}
+
+#expense-form input, #expense-form select {
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    flex: 1; /* Ocupa el espacio disponible */
+}
+
+#expense-form button {
+    padding: 10px 15px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#expense-form button:hover {
+    background-color: #218838;
+}
+
+/* Lista de Gastos */
+#expense-list {
+    list-style: none;
+    padding: 0;
+}
+
+.expense-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    border-bottom: 1px solid #dee2e6;
+    background: #fff;
+}
+
+.expense-item:last-child {
+    border-bottom: none;
+}
+
+.expense-item span {
+    font-weight: bold;
+}
+
+.expense-item .amount {
+    color: #dc3545;
+}
+
+.expense-item .category {
+    font-size: 0.8em;
+    color: #6c757d;
+}
+
+.expense-item .delete-button {
+    background: #c82333;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}

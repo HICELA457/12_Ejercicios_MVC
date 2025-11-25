@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Contraseñas (MVC)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="root">
+        <h1>Generador de Contraseñas Seguras</h1>
+        
+        <div class="password-output">
+            <input type="text" id="password-display" readonly value="Click 'Generar' o ajusta las opciones">
+            <button id="copy-button">Copiar</button>
+        </div>
+
+        <div class="settings">
+            <div class="setting">
+                <label for="length">Longitud de la Contraseña:</label>
+                <div>
+                    <input type="range" id="length" min="4" max="24" value="12">
+                    <span id="length-output">12</span>
+                </div>
+            </div>
+            <div class="setting">
+                <label for="uppercase">Incluir Mayúsculas (A-Z)</label>
+                <input type="checkbox" id="uppercase" checked>
+            </div>
+            <div class="setting">
+                <label for="numbers">Incluir Números (0-9)</label>
+                <input type="checkbox" id="numbers">
+            </div>
+            <div class="setting">
+                <label for="symbols">Incluir Símbolos (!@#$)</label>
+                <input type="checkbox" id="symbols">
+            </div>
+        </div>
+
+        <button id="generate-button">Generar Contraseña</button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 40px;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+}
+
+#root {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* Display de Tiempo */
+.display-container {
+    font-size: 5em;
+    font-weight: 300;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    letter-spacing: -2px;
+}
+
+.ms-segment {
+    font-size: 0.5em;
+    color: #e74c3c;
+}
+
+/* Controles */
+.controls-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.controls-container button {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    flex-grow: 1;
+    max-width: 45%;
+}
+
+.btn-main {
+    background-color: #2ecc71; /* Verde Start */
+    color: white;
+}
+
+.btn-main.running {
+    background-color: #c0392b; /* Rojo Stop */
+}
+
+.btn-main:hover {
+    filter: brightness(1.1);
+}
+
+.btn-secondary {
+    background-color: #ecf0f1;
+    color: #34495e;
+    border: 1px solid #bdc3c7;
+}
+
+.btn-secondary:hover:enabled {
+    background-color: #dcdfe3;
+}
+
+.btn-secondary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Lista de Vueltas */
+.laps-container h2 {
+    color: #3498db;
+    border-bottom: 1px dashed #ecf0f1;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    font-size: 1.3em;
+}
+
+#lap-list {
+    list-style: none;
+    padding: 0;
+    max-height: 250px;
+    overflow-y: auto;
+    text-align: left;
+}
+
+#lap-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 5px;
+    border-bottom: 1px solid #f4f7f6;
+    font-size: 1.1em;
+    color: #34495e;
+}
+
+#lap-list li:last-child {
+    border-bottom: none;
+}
+
+.lap-time {
+    font-weight: bold;
+}
